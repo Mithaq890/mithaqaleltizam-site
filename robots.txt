@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+
+# Prevent indexing of temporary query parameters that do not add content value
+Disallow: /*?utm_
+Disallow: /*?fbclid=
+Disallow: /*?gclid=
+
+Sitemap: https://mithaqaleltizam.sa/sitemap.xml

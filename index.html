@@ -1,0 +1,879 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title data-i18n="meta_title">شركة ميثاق الالتزام للمحاماة والاستشارات القانونية</title>
+  <meta name="description" content="شركة ميثاق الالتزام للمحاماة والاستشارات القانونية — حلول قانونية متكاملة وموثوقة في بريدة، القصيم." data-i18n-attr="content:meta_desc_ar">
+  <meta name="keywords" content="شركة محاماة سعودية, شركة محاماة في بريدة, خدمات قانونية احترافية, محامي متخصص, محامي قضايا تجارية, محامي قضايا أحوال شخصية, افضل محامي بريدة, ميثاق الالتزام, الالتزام, ميثاق, القصيم, محامي القصيم">
+  <meta name="theme-color" content="#0b3d2e">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://mithaqaleltizam.sa/">
+  <link rel="alternate" hreflang="ar-SA" href="https://mithaqaleltizam.sa/?lang=ar">
+  <link rel="alternate" hreflang="en" href="https://mithaqaleltizam.sa/?lang=en">
+  <link rel="alternate" hreflang="x-default" href="https://mithaqaleltizam.sa/">
+
+  <!-- Open Graph / Twitter -->
+  <meta property="og:title" content="شركة ميثاق الالتزام للمحاماة والاستشارات القانونية">
+  <meta property="og:description" content="ميثاق الالتزام .. التزام يصنع الثقة">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ar_SA">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:url" content="https://mithaqaleltizam.sa/">
+  <meta property="og:image" content="assets/og-image.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="assets/og-image.jpg">
+  <meta property="og:image:alt" content="شركة ميثاق الالتزام – التزام يصنع لثقة">
+
+  <!-- Icons -->
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="icon" href="assets/favicon.ico">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Preload first hero image -->
+  <link rel="preload" as="image" href="assets/hero/1.jpg" imagesrcset="assets/hero/1.jpg">
+
+  <style>
+    :root{
+      /* Dark green palette */
+      --navy:#0b3d2e;   /* primary */
+      --navy-2:#0a3226; /* darker / footer */
+      --gold:#c8a45d;
+      --sand:#f7f4ee;
+      --ink:#0a0f14;
+      --muted:#6c7a89;
+      --white:#fff;
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;padding:0;font-family:"Cairo",system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:var(--sand);color:var(--ink);scroll-behavior:smooth}
+    a{color:inherit;text-decoration:none}
+    img{max-width:100%;display:block}
+
+    .topbar{background:var(--navy-2);color:var(--white);padding:8px 16px;font-size:14px}
+    .container{width:min(1200px,92%);margin-inline:auto}
+
+    /* Sticky nav (dark green for logo contrast) */
+    .nav{
+      position:sticky;top:0;z-index:60;
+      background:#082e23; /* deeper dark green for better contrast */
+      backdrop-filter: blur(8px);
+      border-bottom:1px solid rgba(200,164,93,.15)
+    }
+    .nav-inner{display:flex;align-items:center;justify-content:space-between;padding:10px 0}
+    .brand{display:flex;align-items:center;gap:12px}
+    /* ✅ White glow added here */
+   /* Logo in a light container for maximum clarity on dark header */
+.brand img{
+  width:90px; height:90px; object-fit:contain;
+  background:transparent !important;
+  padding:0; border:none; box-shadow:none; filter:none;
+}
+
+/* (Optional) Make it circular instead of rounded-rect */
+/* .brand img { border-radius:50%; } */
+
+    .brand .name{color:#ffffff;font-weight:800;line-height:1.1}
+    .brand .tag{font-size:12px;color:#e2e2e2}
+    .menu{display:flex;gap:18px}
+    .menu a{color:#e8edf3;font-weight:600;padding:10px 12px;border-radius:10px}
+    .menu a:hover{background:rgba(200,164,93,.12);color:#fff}
+    .cta{display:flex;gap:10px;align-items:center}
+    .btn{display:inline-flex;align-items:center;gap:10px;padding:10px 14px;border-radius:12px;border:1px solid transparent;font-weight:700;cursor:pointer;transition:.2s}
+    .btn-gold{background:var(--gold);color:#1b1206}
+    .btn-gold:hover{filter:brightness(.95)}
+    .btn-ghost{border-color:rgba(200,164,93,.5);color:#e8edf3}
+    .btn-ghost:hover{background:rgba(200,164,93,.12)}
+
+    /* Floating language toggle */
+    .lang-fab{
+      position:fixed;top:12px;right:12px;z-index:80;display:flex;gap:6px;
+    }
+    .lang-fab .lang-btn{
+      background:#ffffff;border:1px solid rgba(200,164,93,.6);color:#0b3d2e;
+      padding:6px 10px;border-radius:10px;font-weight:800;cursor:pointer;
+    }
+    .lang-fab .lang-btn.active{background:#c8a45d;color:#1b1206;border-color:transparent}
+    @media (prefers-color-scheme: dark){
+      .lang-fab .lang-btn{ background:#0f231c; color:#e8edf3 }
+    }
+
+    /* Hero */
+    .hero{
+      position:relative;color:var(--white);padding:72px 0 56px;overflow:hidden;
+      background: linear-gradient(180deg,#0b3d2e 0%, #0a3226 100%);
+    }
+    .hero-bg{position:absolute;inset:0;z-index:0}
+    .hero-bg img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;opacity:0;transition:opacity .8s ease}
+    .hero-bg img:first-child{opacity:1}
+    .hero-overlay{
+      position:absolute;inset:0;z-index:1;
+      background:
+        radial-gradient(1200px 600px at 50% -20%, rgba(200,164,93,.18), transparent 60%),
+        linear-gradient(180deg, rgba(11,61,46,.35) 0%, rgba(10,50,38,.65) 70%, rgba(10,50,38,.85) 100%);
+    }
+    .hero > .container{position:relative;z-index:2}
+    @keyframes heroFade{0%{opacity:1}25%{opacity:1}33%{opacity:0}100%{opacity:0}}
+    .hero-bg img:nth-child(1){animation:heroFade 12s infinite}
+    .hero-bg img:nth-child(2){animation:heroFade 12s infinite 4s}
+    .hero-bg img:nth-child(3){animation:heroFade 12s infinite 8s}
+
+    .hero-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:32px;align-items:center}
+    .badge{display:inline-flex;gap:8px;align-items:center;background:rgba(200,164,93,.16);border:1px solid rgba(200,164,93,.35);color:#f5ead6;padding:6px 12px;border-radius:999px;font-weight:700;font-size:13px}
+    .hero h1{font-size:40px;line-height:1.25;margin:14px 0 10px}
+    .hero p{font-size:18px;color:#e9efe9;margin:0 0 20px}
+    .kpis{display:flex;gap:22px;flex-wrap:wrap;margin-top:12px}
+    .kpi{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);padding:14px 16px;border-radius:14px}
+    .kpi strong{display:block;font-size:22px}
+    .card{background:var(--white);border:1px solid #e6e1d7;border-radius:16px;box-shadow:0 8px 24px rgba(11,61,46,.10);padding:18px}
+
+    section{padding:64px 0}
+    section .head{margin-bottom:24px}
+    h2.section-title{font-size:28px;margin:0 0 8px;color:var(--navy)}
+    .section-sub{color:var(--muted);margin:0}
+
+    .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center}
+    .about-photo{overflow:hidden;border-radius:16px;box-shadow:0 8px 24px rgba(11,61,46,.12)}
+    .about-photo img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
+    .about-photo:hover img{transform:scale(1.05)}
+    .pill{display:inline-flex;gap:10px;align-items:center;background:#fff;border:1px dashed rgba(20,37,56,.2);padding:10px 12px;border-radius:999px;font-weight:700;color:var(--navy)}
+
+    /* Services (titles only) */
+    .services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .svc{background:#fff;border:1px solid #eee5d6;border-radius:14px;padding:18px;transition:.2s;text-align:center}
+    .svc:hover{box-shadow:0 8px 20px rgba(11,61,46,.10);transform:translateY(-2px)}
+    .svc h3{margin:4px 0;font-size:18px;color:var(--navy)}
+    .svc p{display:none}
+
+    /* Blog cards */
+    .blog-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .post{background:#fff;border:1px solid #eee5d6;border-radius:14px;overflow:hidden}
+    .post .body{padding:14px}
+    .post .title{margin:6px 0 4px;color:var(--navy)}
+    .post .meta{font-size:12px;color:#6c7a89}
+
+    /* Testimonials marquee */
+    #testimonials{padding-block:64px}
+    .testi-marquee{position:relative;overflow:hidden}
+    .testi-track{display:flex;align-items:stretch;gap:16px;direction:ltr;width:max-content;animation:testiScroll 30s linear infinite}
+    .testi-track:hover,.testi-track:focus-within{animation-play-state:paused}
+    @keyframes testiScroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+    .testi-card{flex:0 0 360px;max-width:80vw;display:flex}
+    .quote{background:#fff;border:1px solid #eee5d6;border-radius:14px;padding:16px}
+    .g-head{display:flex;align-items:center;gap:8px;margin-bottom:6px}
+    .g-badge{display:inline-flex;align-items:center;gap:6px;font-weight:800;color:#1a73e8}
+    .g-badge svg{width:16px;height:16px}
+    .stars{color:#f4b400;font-size:16px;letter-spacing:1px}
+    .who{font-weight:700;color:var(--navy);font-size:15px;margin-top:6px}
+    .g-link{display:inline-flex;align-items:center;gap:6px;margin-top:8px;font-weight:700;color:#1a73e8}
+    .g-link svg{width:14px;height:14px}
+
+    /* Contact */
+    .contact-wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:24px}
+    form{display:grid;gap:12px}
+    label{font-weight:700;color:var(--navy);font-size:14px}
+    input,textarea{width:100%;padding:12px 12px;border:1px solid #e0d9c7;border-radius:12px;background:#fff;font-family:inherit}
+    textarea{min-height:120px;resize:vertical}
+    .note{font-size:13px;color:#6c7a89}
+    .alert{display:none;margin-top:6px;padding:10px 12px;border-radius:10px;font-size:14px}
+    .alert.ok{display:block;background:#e7f6ee;border:1px solid #c8ead6;color:#135d36}
+    .alert.bad{display:block;background:#fdecec;border:1px solid #f3c0c0;color:#7a1e1e}
+
+    .map{border:0;width:100%;height:350px;border-radius:14px}
+
+    /* Subscribe (newsletter) */
+    #subscribe{
+      background:#ffffff;
+      border-top:1px solid #eee5d6;
+      border-bottom:1px solid #eee5d6;
+    }
+    .subscribe-wrap{
+      display:grid;
+      grid-template-columns:1.2fr .8fr;
+      gap:20px;
+      align-items:center;
+    }
+    .subscribe-card{
+      background:#fff;border:1px solid #e6e1d7;border-radius:16px;box-shadow:0 8px 24px rgba(11,61,46,.08);padding:18px;
+    }
+    .subscribe-form{display:flex;gap:10px;flex-wrap:wrap}
+    .subscribe-form input[type="email"]{
+      flex:1 1 260px;
+      padding:12px 12px;border:1px solid #e0d9c7;border-radius:12px;background:#fff;font-family:inherit
+    }
+
+    footer{
+      background: var(--navy-2);
+      color:#d7dce2;
+      padding:28px 0;
+      margin-top:24px;
+      border-top:1px solid rgba(200,164,93,.15)
+    }
+    .foot-grid{display:grid;grid-template-columns:1.2fr .8fr .8fr;gap:24px}
+
+    /* Social links: dark green in content sections */
+    .social a{
+      display:inline-flex;align-items:center;gap:8px;margin-inline:6px 0;
+      color:var(--navy); font-weight:700;
+    }
+    .social a svg{width:18px;height:18px;display:inline-block}
+    .social a:hover{opacity:.9}
+
+    /* Footer social icons in golden color */
+    footer .social a{ color: var(--gold); }
+    footer .social a:hover{ filter:brightness(1.08); }
+
+    .copy{margin-top:8px;font-size:13px;color:#b8c3cf}
+
+    .fab-wa{position:fixed;left:18px;bottom:18px;background:#25D366;color:#fff;border:none;border-radius:999px;padding:12px 16px;font-weight:800;box-shadow:0 10px 24px rgba(0,0,0,.2);z-index:50}
+    .fab-wa:hover{filter:brightness(.95)}
+
+    [data-anim]{opacity:0;transform:translateY(12px);transition:opacity .6s ease, transform .6s ease}
+    [data-anim].in{opacity:1;transform:none}
+
+    /* Mobile tweaks */
+    @media (max-width:990px){
+      .hero-grid,.about-grid,.services-grid,.contact-wrap,.foot-grid,.subscribe-wrap{grid-template-columns:1fr}
+      .menu{display:none}
+      .cta{display:none}
+      .hero{padding-top:56px}
+    }
+    @media (max-width:600px){
+      .brand img{ width:28px; height:28px; }
+    }
+    @media (prefers-reduced-motion:reduce){
+      .hero-bg img{animation:none}
+      .testi-track{animation:none}
+    }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "LegalService",
+        "name": "Mithaq Al-Iltizam Law Firm & Legal Consultancy",
+        "url": "https://mithaqaleltizam.sa/",
+        "image": "https://mithaqaleltizam.sa/assets/og-image.jpg",
+        "logo": "https://mithaqaleltizam.sa/assets/logo.png",
+        "description": "Integrated legal and advisory services for individuals and organizations across Saudi Arabia.",
+        "telephone": "+966554181890",
+        "email": "info@mithaqaleltizam.sa",
+        "priceRange": "Contact for details",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Omar Bin Sulaym St., Al-Rayan District",
+          "addressLocality": "Buraidah",
+          "addressRegion": "Al-Qassim",
+          "postalCode": "52377",
+          "addressCountry": "SA"
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Sunday",
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday"
+            ],
+            "opens": "08:00",
+            "closes": "23:00"
+          }
+        ],
+        "sameAs": [
+          "https://www.linkedin.com/company/%D8%B4%D8%B1%D9%83%D8%A9-%D9%85%D9%8A%D8%AB%D8%A7%D9%82-%D8%A7%D9%84%D8%A7%D9%84%D8%AA%D8%B2%D8%A7%D9%85/",
+          "https://x.com/law_mithaq?s=21&t=xwXYdaC0sJbTLNIrdTGDew",
+          "https://wa.me/966554181890"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "url": "https://mithaqaleltizam.sa/",
+        "name": "Mithaq Al-Iltizam",
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": "https://mithaqaleltizam.sa/?s={search_term_string}",
+          "query-input": "required name=search_term_string"
+        }
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+
+  <!-- Floating language toggle -->
+  <div class="lang-fab" role="tablist" aria-label="Language">
+    <button class="lang-btn active" data-lang="ar" role="tab" aria-selected="true">العربية</button>
+    <button class="lang-btn" data-lang="en" role="tab" aria-selected="false">EN</button>
+  </div>
+
+  <!-- Topbar -->
+  <div class="topbar">
+    <div class="container" style="display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap">
+      <div data-i18n="hours">أوقات العمل الرسمية: الأحد - الخميس / 8 صباحًا - 11 مساءً</div>
+      <div>
+        <a href="tel:966554181890" style="margin-inline:10px">966554181890</a> |
+        <a href="mailto:info@mithaqaleltizam.sa" style="margin-inline:10px">info@mithaqaleltizam.sa</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Nav -->
+  <header class="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="#home" aria-label="الرئيسية">
+        <img src="assets/logo.png" alt="Logo">
+        <div>
+          <div class="name" data-i18n="brand_name">شركة ميثاق الالتزام</div>
+          <div class="tag" data-i18n="brand_tag">للمحاماة والاستشارات القانونية</div>
+        </div>
+      </a>
+      <nav class="menu" aria-label="Main Menu">
+        <a href="#about" data-i18n="nav_about">من نحن</a>
+        <a href="#services" data-i18n="nav_services">خدماتنا</a>
+        <a href="#blog" data-i18n="nav_blog">المدونة</a>
+        <a href="#testimonials" data-i18n="nav_testimonials">آراء العملاء</a>
+        <a href="#contact" data-i18n="nav_contact">اتصل بنا</a>
+        <a href="#map" data-i18n="nav_map">مقرنا</a>
+      </nav>
+      <div class="cta">
+        <a class="btn btn-ghost" href="https://wsend.co/966554181890" target="_blank" rel="noopener" data-i18n="cta_whatsapp">واتساب</a>
+        <a class="btn btn-gold" href="#contact" data-i18n="cta_message">اترك رسالة</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section id="home" class="hero">
+    <div class="hero-bg" aria-hidden="true">
+      <img src="assets/hero/1.jpg" alt="">
+      <img src="assets/hero/2.jpg" alt="">
+      <img src="assets/hero/3.jpg" alt="">
+    </div>
+    <div class="hero-overlay" aria-hidden="true"></div>
+
+    <div class="container hero-grid">
+      <div data-anim>
+        <span class="badge" data-i18n="hero_badge">ميثاق الالتزام .. التزام يصنع الثقة</span>
+        <h1 data-i18n="hero_title">شركة ميثاق الالتزام للمحاماة والاستشارات القانونية</h1>
+        <p data-i18n="hero_sub">خدمات قانونية واستشارية متكاملة تقوم على المهنية والالتزام والاحترافية والجودة — لتمكينكم من تحقيق أهدافكم بثقة.</p>
+        <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:8px">
+          <a class="btn btn-gold" href="#services" data-i18n="btn_view_services">استعراض الخدمات</a>
+          <a class="btn btn-ghost" href="#about" data-i18n="btn_about_us">تعرف علينا</a>
+        </div>
+        <div class="kpis">
+          <div class="kpi">
+            <strong data-i18n="kpi1_title">التزام</strong>
+          </div>
+          <div class="kpi">
+            <strong data-i18n="kpi2_title">جودة</strong>
+          </div>
+          <div class="kpi">
+            <strong data-i18n="kpi3_title">احترافية</strong>
+          </div>
+        </div>
+      </div>
+
+      <!-- Hero form -> Formspree -->
+      <div data-anim class="card">
+        <h3 style="margin:0 0 6px;color:var(--navy)" data-i18n="form_title">اترك رسالة</h3>
+        <p class="note" data-i18n="form_note">سنعاود التواصل خلال ساعات العمل.</p>
+        <form id="heroForm" action="https://formspree.io/f/mldpokwa" method="POST" novalidate>
+          <input type="hidden" name="form_source" value="hero_form">
+          <label for="hName" data-i18n="label_name">الاسم</label>
+          <input id="hName" name="name" placeholder="اسمك الكامل" required data-i18n-attr="placeholder:ph_name_ar">
+          <label for="hEmail" data-i18n="label_email">البريد الإلكتروني</label>
+          <input id="hEmail" name="email" type="email" placeholder="name@example.com" required>
+          <label for="hPhone" data-i18n="label_phone">رقم الجوال</label>
+          <input id="hPhone" name="phone" inputmode="tel" placeholder="05xxxxxxxx" required data-i18n-attr="placeholder:ph_phone_ar">
+          <label for="hMsg" data-i18n="label_message">الرسالة</label>
+          <textarea id="hMsg" name="message" placeholder="اكتب رسالتك هنا..." required data-i18n-attr="placeholder:ph_msg_ar"></textarea>
+          <button class="btn btn-gold" type="submit" data-i18n="btn_send">إرسال</button>
+          <div id="heroAlert" class="alert"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about">
+    <div class="container">
+      <div class="head">
+        <h2 class="section-title" data-i18n="about_title">من نحن</h2>
+        <p class="section-sub" data-i18n="about_sub">نبذة تعريفية</p>
+      </div>
+      <div class="about-grid">
+        <div class="about-photo" data-anim>
+          <img src="assets/about.jpg" alt="" />
+        </div>
+        <div data-anim class="card">
+          <div class="pill" data-i18n="about_pill">شركة ميثاق الالتزام للمحاماة والاستشارات القانونية</div>
+          <p style="margin-top:12px" data-i18n="about_p1">
+            نحن في شركة ميثاق الالتزام للمحاماة والاستشارات القانونية نسعى لتقديم خدمات قانونية واستشارية متكاملة تقوم على أسس مهنية راسخة وقيم عالية من الالتزام، نعمل على تمكين عملائنا من تحقيق أهدافهم بثقة عبر حلول مبتكرة ومتكاملة، مع الحرص على الاحترافية والجودة.
+          </p>
+          <h3 style="margin:20px 0 8px;color:var(--navy)" data-i18n="team_title">نبذة عن الفريق</h3>
+          <p data-i18n="about_team">
+            يضم فريق ميثاق الالتزام نخبة من المحامين والمستشارين القانونيين ذوي الخبرة والكفاءة، الذين يجمعون بين المعرفة العميقة بالقوانين والأنظمة، والقدرة على ابتكار الحلول التي تلبي احتياجات العملاء بكفاءة وفاعلية.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services (titles only) -->
+  <section id="services">
+    <div class="container">
+      <div class="head">
+        <h2 class="section-title" data-i18n="services_title">خدماتنا</h2>
+    
+      </div>
+      <div class="services-grid">
+        <div class="svc" data-anim><h3 data-i18n="svc1_t">تقديم الاستشارات والدراسات القانونية</h3></div>
+        <div class="svc" data-anim><h3 data-i18n="svc2_t">كتابة المذكرات واللوائح</h3></div>
+        <div class="svc" data-anim><h3 data-i18n="svc3_t">تأسيس الشركات</h3></div>
+        <div class="svc" data-anim><h3 data-i18n="svc4_t">صياغة العقود والاتفاقيات بمختلف اللغات</h3></div>
+        <div class="svc" data-anim><h3 data-i18n="svc5_t">التحكيم</h3></div>
+        <div class="svc" data-anim><h3 data-i18n="svc6_t">الملكية الفكرية</h3></div>
+        <div class="svc" data-anim><h3 data-i18n="svc7_t">التوثيق</h3></div>
+        <div class="svc" data-anim><h3 data-i18n="svc8_t">التسجيل العيني للعقار</h3></div>
+        <div class="svc" data-anim><h3 data-i18n="svc9_t">الترافع أمام المحاكم واللجان شبة القضائية</h3></div>
+        <div class="svc" data-anim><h3 data-i18n="svc10_t">الحوكمة والسياسات العامة</h3></div>
+        <div class="svc" data-anim><h3 data-i18n="svc11_t">التدريب والتأهيل القانوني</h3></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Blog -->
+  <section id="blog">
+    <div class="container">
+      <div class="head">
+        <h2 class="section-title" data-i18n="blog_title">المدونة</h2>
+        <p class="section-sub" data-i18n="blog_sub">قسم داخل الموقع لعرض المقالات</p>
+      </div>
+      <div class="blog-grid" data-editable-grid>
+        <!-- انسخ كتلة .post التالية لإضافة مقال جديد -->
+        <article class="post">
+          <img src="assets/hero/article1 logo.png" alt="ضوابط الإعلانات الإلكترونية في النظام السعودي">
+          <div class="body">
+            <h3 class="title">ضوابط الإعلانات الإلكترونية في النظام السعودي</h3>
+            <p class="meta">قراءة في المواد (10 – 11 - 12) من نظام التجارة الإلكترونية</p>
+            <a href="article1.html" class="btn btn-gold" style="margin-top:12px;display:inline-block;font-size:14px;padding:8px 14px">اعرف المزيد</a>
+          </div>
+        </article>
+
+        <article class="post">
+          <img src="assets/hero/2.jpg" alt="">
+          <div class="body"><!-- أضف تفاصيل المقال هنا --></div>
+        </article>
+
+        <article class="post">
+          <img src="assets/hero/3.jpg" alt="">
+          <div class="body"><!-- أضف تفاصيل المقال هنا --></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section id="testimonials">
+    <div class="container">
+      <div class="head">
+        <h2 class="section-title" data-i18n="testi_title">آراء العملاء</h2>
+        <p class="section-sub" data-i18n="testi_sub">مقتطفات من تقييمات Google — يعرض الشريط تلقائيًا ويمكن إيقافه بتمرير المؤشر</p>
+      </div>
+
+      <!-- Elfsight Google Reviews | شركة ميثاق الالتزام للمحاماة والاستشارات القانونية -->
+      <script src="https://elfsightcdn.com/platform.js" async></script>
+      <div class="elfsight-app-deb5135b-c17d-47dc-9544-9e27491937ed" data-elfsight-app-lazy></div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <div class="container">
+      <div class="head">
+        <h2 class="section-title" data-i18n="contact_title">اترك رسالة</h2>
+        <p class="section-sub" data-i18n="contact_sub">املأ الحقول وسنعاود التواصل</p>
+      </div>
+      <div class="contact-wrap">
+        <!-- Contact form -> Formspree -->
+        <div class="card" data-anim>
+          <form id="contactForm" action="https://formspree.io/f/mldpokwa" method="POST" novalidate>
+            <input type="hidden" name="form_source" value="contact_form">
+            <label for="cName" data-i18n="label_name">الاسم</label>
+            <input id="cName" name="name" placeholder="اسمك الكامل" required data-i18n-attr="placeholder:ph_name_ar">
+
+            <label for="cEmail" data-i18n="label_email">البريد الإلكتروني</label>
+            <input id="cEmail" name="email" type="email" placeholder="name@example.com" required>
+
+            <label for="cPhone" data-i18n="label_phone">رقم الجوال</label>
+            <input id="cPhone" name="phone" inputmode="tel" placeholder="05xxxxxxxx" required data-i18n-attr="placeholder:ph_phone_ar">
+
+            <label for="cMsg" data-i18n="label_message">الرسالة</label>
+            <textarea id="cMsg" name="message" placeholder="تفاصيل طلبك أو استفسارك" required data-i18n-attr="placeholder:ph_msg_ar"></textarea>
+
+            <button class="btn btn-gold" type="submit" data-i18n="btn_send">إرسال</button>
+            <div id="formAlert" class="alert"></div>
+            <p class="note" data-i18n="privacy_note">بالإرسال أنت توافق على سياسة الخصوصية.</p>
+          </form>
+        </div>
+
+        <div class="card" data-anim>
+          <h3 style="margin:0 0 8px;color:var(--navy)" data-i18n="contact_data">بيانات التواصل</h3>
+          <p data-i18n="hours">أوقات العمل الرسمية: الأحد - الخميس / 8 صباحًا - 11 مساءً</p>
+          <p><span data-i18n="phone_label">الرقم:</span> <a href="tel:966554181890">966554181890</a></p>
+          <p><span data-i18n="email_label">البريد الإلكتروني:</span> <a href="mailto:info@mithaqaleltizam.sa">info@mithaqaleltizam.sa</a></p>
+          <p data-i18n="address">العنوان: المملكة العربية السعودية - القصيم - بريدة - حي الريان - شارع عمر بن سليم — الرمز البريدي: 52377</p>
+          <div style="margin-top:12px;display:flex;gap:14px;flex-wrap:wrap" class="social">
+            <a href="https://www.linkedin.com/company/%D8%B4%D8%B1%D9%83%D8%A9-%D9%85%D9%8A%D8%AB%D8%A7%D9%82-%D8%A7%D9%84%D8%A7%D9%84%D8%AA%D8%B2%D8%A7%D9%85/" target="_blank" rel="noopener" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5C4.98 4.88 3.87 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1s2.48 1.12 2.48 2.5zM.5 8.5h4V24h-4V8.5zm7.5 0h3.8v2.1h.05c.53-1 1.84-2.1 3.8-2.1 4.06 0 4.8 2.67 4.8 6.14V24h-4v-7.33c0-1.75-.03-4-2.44-4-2.44 0-2.82 1.9-2.82 3.86V24h-4V8.5z"/></svg>
+              LinkedIn
+            </a>
+            <a href="https://x.com/law_mithaq?s=21&t=xwXYdaC0sJbTLNIrdTGDew" target="_blank" rel="noopener" aria-label="X">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.9 2H22l-7.1 8.12L23.5 22h-6.8l-5.3-6.83L5 22H2l7.8-8.94L.8 2h6.9l4.8 6.26L18.9 2Zm-1.2 18h2l-9.2-12h-2L17.7 20Z"/></svg>
+              X
+            </a>
+            <a href="https://wsend.co/966554181890" target="_blank" rel="noopener" aria-label="WhatsApp">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M.5 23.5 2.1 17A9.5 9.5 0 1 1 12 21.5 9.4 9.4 0 0 1 6.9 20l-6.4 3.5ZM12 3.5a8 8 0 0 0-6.8 12.3l-.4 .7-1 3.6 3.7-1 .7-.4A8 8 0 1 0 12 3.5Zm4.7 11.7c-.2 .6-1.1 1-1.6 1.1-.4 .1-1 .1-1.7-.1-3-.9-5-3.6-5.2-3.8-.1-.2-1.3-1.7-1.3-3.3s.8-2.4 1.1-2.7c.3-.3.7-.4.9-.4ه.7c.2 0 .5-.1 .7.6.2 .7.8 2.4.8 2.6 0 .2.1 .4 0 .5 0 .1-.1 .3-.3 .5l-.4 .4c-.1 .1-.3 .3-.1 .7.2 .3.8 1.3 1.8 2.1 1.2 1 2.1 1.3 2.4 1.5.3 .1.6 .1 .8-.1.3-.3 1-1.2 1.2-1.6.2-.4.5-.3.7-.2.2 .1 1.6 .8 1.8 .9.1 .1.2 .1.2 .2Z"/></svg>
+              WhatsApp
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Map -->
+  <section id="map">
+    <div class="container">
+      <div class="head">
+        <h2 class="section-title" data-i18n="map_title">مقرنا على الخريطة</h2>
+        <p class="section-sub" data-i18n="map_sub">إضافة خرائط قوقل لعرض موقع الشركة بدقة</p>
+      </div>
+      <iframe class="map" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+        src="https://www.google.com/maps?q=%D8%A7%D9%84%D9%85%D9%85%D9%84%D9%83%D8%A9%20%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9%20-%20%D8%A7%D9%84%D9%82%D8%B5%D9%8A%D9%85%20-%20%D8%A8%D8%B1%D9%8A%D8%AF%D8%A9%20-%20%D8%AD%D9%8A%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D9%86%20-%20%D8%B4%D8%A7%D8%B1%D8%B9%20%D8%B9%D9%85%D8%B1%20%D8%A8%D9%86%20%D8%B3%D9%84%D9%8A%D9%85&output=embed">
+      </iframe>
+      <p class="note" style="margin-top:8px">
+        <span data-i18n="map_link_label">رابط خرائط قوقل الأصلي:</span>
+        <a href="https://maps.app.goo.gl/TdyAfnGzU4o8LD2D9?g_st=iwb" target="_blank" rel="noopener" data-i18n="map_open">فتح في الخرائط</a>
+      </p>
+    </div>
+  </section>
+
+  <!-- Subscribe (Newsletter) -> Formspree -->
+  <section id="subscribe">
+    <div class="container">
+      <div class="subscribe-wrap">
+        <div class="subscribe-card" data-anim>
+          <div class="head" style="margin-bottom:8px">
+            <h2 class="section-title" data-i18n="subscribe_title">اشترك في النشرة البريدية</h2>
+            <p class="section-sub" data-i18n="subscribe_sub">استقبل أحدث المقالات والتنبيهات القانونية على بريدك.</p>
+          </div>
+          <form id="subscribeForm" class="subscribe-form" action="https://formspree.io/f/mldpokwa" method="POST" novalidate>
+            <input type="hidden" name="form_source" value="newsletter_form">
+            <input id="sEmail" name="email" type="email" placeholder="name@example.com" aria-label="Email" required>
+            <button class="btn btn-gold" type="submit" data-i18n="subscribe_cta">اشترك</button>
+          </form>
+          <div id="subAlert" class="alert" role="status" aria-live="polite"></div>
+          <p class="note" data-i18n="subscribe_note">يمكنك إلغاء الاشتراك في أي وقت عبر مراسلتنا.</p>
+        </div>
+        <div data-anim></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container foot-grid">
+      <div>
+        <div class="brand" style="gap:10px;margin-bottom:8px">
+          <img src="assets/logo.png" alt="Logo">
+          <div>
+            <div class="name" data-i18n="brand_name">شركة ميثاق الالتزام</div>
+            <div class="tag" data-i18n="brand_tag">للمحاماة والاستشارات القانونية</div>
+          </div>
+        </div>
+        <p style="margin:6px 0 0" data-i18n="hero_badge">ميثاق الالتزام .. التزام يصنع الثقة</p>
+        <p class="copy">© <span id="yr"></span> <span data-i18n="rights">جميع الحقوق محفوظة.</span></p>
+      </div>
+      <div>
+        <h4 style="margin:0 0 8px;color:#f3efe6" data-i18n="quick_links">روابط سريعة</h4>
+        <div style="display:grid;gap:8px">
+          <a href="#about" data-i18n="nav_about">من نحن</a>
+          <a href="#services" data-i18n="nav_services">خدماتنا</a>
+          <a href="#blog" data-i18n="nav_blog">المدونة</a>
+          <a href="#contact" data-i18n="nav_contact">اتصل بنا</a>
+          <a href="#subscribe" data-i18n="nav_subscribe">النشرة البريدية</a>
+        </div>
+      </div>
+      <div>
+        <h4 style="margin:0 0 8px;color:#f3efe6"></h4>
+        <div class="social" style="display:flex;gap:14px;flex-wrap:wrap">
+          <!-- Footer icons are golden via CSS override -->
+          <a href="https://www.linkedin.com/company/%D8%B4%D8%B1%D9%83%D8%A9-%D9%85%D9%8A%D8%AB%D8%A7%D9%82-%D8%A7%D9%84%D8%A7%D9%84%D8%AA%D8%B2%D8%A7%D9%85/" target="_blank" rel="noopener" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5C4.98 4.88 3.87 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1s2.48 1.12 2.48 2.5zM.5 8.5h4V24h-4V8.5zm7.5 0h3.8v2.1h.05c.53-1 1.84-2.1 3.8-2.1 4.06 0 4.8 2.67 4.8 6.14V24h-4v-7.33c0-1.75-.03-4-2.44-4-2.44 0-2.82 1.9-2.82 3.86V24h-4V8.5z"/></svg>
+            LinkedIn
+          </a>
+          <a href="https://x.com/law_mithaq?s=21&t=xwXYdaC0sJbTLNIrdTGDew" target="_blank" rel="noopener" aria-label="X">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.9 2H22l-7.1 8.12L23.5 22h-6.8l-5.3-6.83L5 22H2l7.8-8.94L.8 2h6.9l4.8 6.26L18.9 2Zm-1.2 18h2l-9.2-12h-2L17.7 20Z"/></svg>
+            X
+          </a>
+          <a href="https://wsend.co/966554181890" target="_blank" rel="noopener" aria-label="WhatsApp">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M.5 23.5 2.1 17A9.5 9.5 0 1 1 12 21.5 9.4 9.4 0 0 1 6.9 20l-6.4 3.5ZM12 3.5a8 8 0 0 0-6.8 12.3l-.4 .7-1 3.6 3.7-1 .7-.4A8 8 0 1 0 12 3.5Zm4.7 11.7c-.2 .6-1.1 1-1.6 1.1-.4 .1-1 .1-1.7-.1-3-.9-5-3.6-5.2-3.8-.1-.2-1.3-1.7-1.3-3.3s.8-2.4 1.1-2.7c.3-.3.7-.4.9-.4ه.7c.2 0 .5-.1 .7.6.2 .7.8 2.4.8 2.6 0 .2.1 .4 0 .5 0 .1-.1 .3-.3 .5l-.4 .4c-.1 .1-.3 .3-.1 .7.2 .3.8 1.3 1.8 2.1 1.2 1 2.1 1.3 2.4 1.5.3 .1.6 .1 .8-.1.3-.3 1-1.2 1.2-1.6.2-.4.5-.3.7-.2.2 .1 1.6 .8 1.8 .9.1 .1.2 .1.2 .2Z"/></svg>
+            WhatsApp
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp Floating Button -->
+  <a class="fab-wa" href="https://wsend.co/966554181890" aria-label="WhatsApp" target="_blank" rel="noopener" data-i18n="cta_whatsapp">واتساب</a>
+<script>
+    // Year + fade-in
+    document.getElementById('yr') && (document.getElementById('yr').textContent = new Date().getFullYear());
+    const io = new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:0.12});
+    document.querySelectorAll('[data-anim]').forEach(el=>io.observe(el));
+
+    // Helpers
+    function serialize(form){return [...new FormData(form).entries()].reduce((o,[k,v])=>(o[k]=v.trim(),o),{})}
+    function showAlert(el, ok, msg){el.className='alert '+(ok?'ok':'bad');el.textContent=msg}
+    function validEmail(e){ return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(e||""); }
+    function validate(d){
+      const emailOk = validEmail(d.email);
+      const phoneOk = /^\+?\d{8,15}$|^0\d{9,10}$/.test(d.phone||"");
+      return d.name && emailOk && phoneOk && d.message;
+    }
+
+    // i18n dict
+    const dict = {
+      ar: {
+        dir: 'rtl', lang: 'ar',
+        meta_title: 'شركة ميثاق الالتزام للمحاماة والاستشارات القانونية',
+        meta_desc_ar: 'شركة ميثاق الالتزام للمحاماة والاستشارات القانونية — حلول قانونية متكاملة وموثوقة في بريدة، القصيم.',
+        brand_name:'شركة ميثاق الالتزام', brand_tag:'للمحاماة والاستشارات القانونية',
+        nav_about:'من نحن', nav_services:'خدماتنا', nav_blog:'المدونة', nav_testimonials:'آراء العملاء', nav_contact:'اتصل بنا', nav_map:'مقرنا', nav_subscribe:'النشرة البريدية',
+        cta_whatsapp:'واتساب', cta_message:'اترك رسالة',
+        hero_badge:'ميثاق الالتزام .. التزام يصنع الثقة',
+        hero_title:'شركة ميثاق الالتزام للمحاماة والاستشارات القانونية',
+        hero_sub:'خدمات قانونية واستشارية متكاملة تقوم على المهنية والالتزام والاحترافية والجودة — لتمكينكم من تحقيق أهدافكم بثقة.',
+        btn_view_services:'استعراض الخدمات', btn_about_us:'تعرف علينا', btn_send:'إرسال',
+        kpi1_title:'التزام', kpi2_title:'جودة', kpi3_title:'احترافية',
+        about_title:'من نحن', about_sub:'نبذة تعريفية', about_pill:'شركة ميثاق الالتزام للمحاماة والاستشارات القانونية',
+        about_p1:'نحن في شركة ميثاق الالتزام للمحاماة والاستشارات القانونية نسعى لتقديم خدمات قانونية واستشارية متكاملة تقوم على أسس مهنية راسخة وقيم عالية من الالتزام، نعمل على تمكين عملائنا من تحقيق أهدافهم بثقة عبر حلول مبتكرة ومتكاملة، مع الحرص على الاحترافية والجودة.',
+        team_title:'نبذة عن الفريق',
+        about_team:'يضم فريق ميثاق الالتزام نخبة من المحامين والمستشارين القانونيين ذوي الخبرة والكفاءة، الذين يجمعون بين المعرفة العميقة بالقوانين والأنظمة، والقدرة على ابتكار الحلول التي تلبي احتياجات العملاء بكفاءة وفاعلية.',
+        services_title:'خدماتنا', services_sub:'حلول قانونية شاملة',
+        svc1_t:'تقديم الاستشارات والدراسات القانونية',
+        svc2_t:'كتابة المذكرات واللوائح',
+        svc3_t:'تأسيس الشركات',
+        svc4_t:'صياغة العقود والاتفاقيات بمختلف اللغات',
+        svc5_t:'التحكيم',
+        svc6_t:'الملكية الفكرية',
+        svc7_t:'التوثيق',
+        svc8_t:'التسجيل العيني للعقار',
+        svc9_t:'الترافع أمام المحاكم واللجان شبة القضائية',
+        svc10_t:'الحوكمة والسياسات العامة',
+        svc11_t:'التدريب والتأهيل القانوني',
+        blog_title:'المدونة', blog_sub:'',
+        post1_t:'', post1_m:'', post1_d:'',
+        post2_t:'', post2_m:'', post2_d:'',
+        post3_t:'', post3_m:'', post3_d:'',
+        testi_title:'آراء العملاء', testi_sub:'مقتطفات من تقييمات Google — يعرض الشريط تلقائيًا ويمكن إيقافه بتمرير المؤشر',
+        contact_title:'اترك رسالة', contact_sub:'املأ الحقول وسنعاود التواصل',
+        contact_data:'بيانات التواصل',
+        hours:'أوقات العمل الرسمية: الأحد - الخميس / 8 صباحًا - 11 مساءً',
+        phone_label:'الرقم:', email_label:'البريد الإلكتروني:',
+        address:'العنوان: المملكة العربية السعودية - القصيم - بريدة - حي الريان - شارع عمر بن سليم — الرمز البريدي: 52377',
+        map_title:'مقرنا على الخريطة', map_sub:'إضافة خرائط قوقل لعرض موقع الشركة بدقة', map_link_label:'رابط خرائط قوقل الأصلي:', map_open:'فتح في الخرائط',
+        quick_links:'روابط سريعة', footer_contact:'', rights:'جميع الحقوق محفوظة.',
+        label_name:'الاسم', label_email:'البريد الإلكتروني', label_phone:'رقم الجوال', label_message:'الرسالة',
+        ph_name_ar:'اسمك الكامل', ph_phone_ar:'05xxxxxxxx', ph_msg_ar:'اكتب رسالتك هنا...',
+        form_title:'اترك رسالة', form_note:'سنعاود التواصل خلال ساعات العمل.',
+        v_error:'تحقق من الحقول (بريد/جوال صحيحان).',
+        email_ok:'تم الإرسال بنجاح! سنعاود التواصل قريبًا.',
+        email_err:'حدث خطأ أثناء الإرسال. حاول مرة أخرى لاحقًا.',
+        email_net:'تعذر الاتصال بالخدمة. تحقق من الإنترنت.',
+        subscribe_title:'اشترك في النشرة البريدية',
+        subscribe_sub:'استقبل أحدث المقالات والتنبيهات القانونية على بريدك.',
+        subscribe_cta:'اشترك',
+        subscribe_ok:'تم الاشتراك بنجاح! شكراً لانضمامك.',
+        subscribe_err:'يرجى إدخال بريد إلكتروني صالح.',
+        subscribe_note:'يمكنك إلغاء الاشتراك في أي وقت عبر مراسلتنا.'
+      },
+      en: {
+        dir: 'ltr', lang: 'en',
+        meta_title: 'Mithaq Al-Iltizam Law Firm & Legal Consultancy',
+        meta_desc_ar: 'Mithaq Al-Iltizam Law Firm — integrated, trusted legal solutions in Buraidah, Al-Qassim.',
+        brand_name:'Mithaq Al-Iltizam', brand_tag:'Law Firm & Legal Consultancy',
+        nav_about:'About', nav_services:'Services', nav_blog:'Blog', nav_testimonials:'Testimonials', nav_contact:'Contact', nav_map:'Location', nav_subscribe:'Newsletter',
+        cta_whatsapp:'WhatsApp', cta_message:'Leave a Message',
+        hero_badge:'Mithaq Al-Iltizam — Commitment that builds trust',
+        hero_title:'Mithaq Al-Iltizam Law Firm & Legal Consultancy',
+        hero_sub:'Integrated legal and advisory services built on professionalism, quality, and commitment — empowering you to achieve your goals with confidence.',
+        btn_view_services:'View Services', btn_about_us:'About Us', btn_send:'Send',
+        kpi1_title:'Commitment', kpi2_title:'Quality', kpi3_title:'Professionalism',
+        about_title:'About Us', about_sub:'Who We Are', about_pill:'Mithaq Al-Iltizam Law Firm & Legal Consultancy',
+        about_p1:'We provide comprehensive legal and advisory services grounded in strong professional standards and high values of commitment. We empower our clients to achieve their goals with confidence through innovative and integrated solutions, while maintaining the highest standards of Commitment, quality, and professionalism.',
+        team_title:'Our Team',
+        about_team:'Our team is made up of highly experienced lawyers and legal consultants, who blend in-depth knowledge of laws and regulations with the ability to deliver practical and effective solutions tailored to our clients\' needs.',
+        about_note:'+ We plan to add individual team profiles later; for now, this summary suffices.',
+        services_title:'Services', services_sub:'Comprehensive Legal Solutions',
+        svc1_t:'Legal Consultations & Studies',
+        svc2_t:'Drafting Memos and Pleadings',
+        svc3_t:'Company Formation',
+        svc4_t:'Contract and Agreement Drafting in Multiple Languages',
+        svc5_t:'Arbitration',
+        svc6_t:'Intellectual Property',
+        svc7_t:'Notarization',
+        svc8_t:'Real Estate Registration',
+        svc9_t:'Litigation before Courts & Quasi-Judicial Committees',
+        svc10_t:'Governance & Public Policies',
+        svc11_t:'Legal Training and Qualification',
+        blog_title:'Blog', blog_sub:'',
+        post1_t:'', post1_m:'', post1_d:'',
+        post2_t:'', post2_m:'', post2_d:'',
+        post3_t:'', post3_m:'', post3_d:'',
+        testi_title:'Testimonials', testi_sub:'Highlights from Google reviews — auto-scrolling marquee',
+        contact_title:'Leave a Message', contact_sub:'Fill in your details, and we’ll be in touch shortly to assist you.',
+        contact_data:'Contact Details',
+        hours:'Official Working Hours: Sun – Thu / 8 AM – 11 PM',
+        phone_label:'Phone:', email_label:'Email:',
+        address:'Address: Kingdom of Saudi Arabia – Al-Qassim – Buraidah – Al-Rayan District – Omar Bin Sulaym St. – Postal Code: 52377',
+        map_title:'Our Location on the Map', map_sub:'Google Maps showing our exact office location', map_link_label:'Original Google Maps link:', map_open:'Open in Maps',
+        quick_links:'Quick Links', footer_contact:'', rights:'All rights reserved.',
+        label_name:'Name', label_email:'Email', label_phone:'Mobile', label_message:'Message',
+        ph_name_ar:'Your full name', ph_phone_ar:'05xxxxxxxx or +966...', ph_msg_ar:'Write your message...',
+        form_title:'Leave a Message', form_note:'We’ll reply during working hours.',
+        v_error:'Please check the fields (valid email/phone).',
+        email_ok:'Sent successfully! We will get back to you soon.',
+        email_err:'There was an error sending your message. Please try again later.',
+        email_net:'Unable to reach the service. Please check your connection.',
+        subscribe_title:'Subscribe to our newsletter',
+        subscribe_sub:'Get the latest articles and legal alerts in your inbox.',
+        subscribe_cta:'Subscribe',
+        subscribe_ok:'Subscribed successfully! Thank you.',
+        subscribe_err:'Please enter a valid email address.',
+        subscribe_note:'You can unsubscribe anytime by contacting us.'
+      }
+    };
+
+    // Apply translations
+    function applyLang(lang){
+      const d = dict[lang] || dict.ar;
+      document.documentElement.setAttribute('lang', d.lang);
+      document.documentElement.setAttribute('dir', d.dir);
+      document.querySelectorAll('.lang-btn').forEach(b=>{
+        const active = b.dataset.lang === lang;
+        b.classList.toggle('active', active);
+        b.setAttribute('aria-selected', active ? 'true' : 'false');
+      });
+      document.querySelectorAll('[data-i18n]').forEach(el=>{
+        const key = el.getAttribute('data-i18n');
+        if (d[key] !== undefined) el.textContent = d[key];
+      });
+      document.querySelectorAll('[data-i18n-attr]').forEach(el=>{
+        const pairs = el.getAttribute('data-i18n-attr').split(',').map(s=>s.trim());
+        pairs.forEach(p=>{
+          const [attr, key] = p.split(':');
+          if (attr && key && d[key] !== undefined) el.setAttribute(attr, d[key]);
+        });
+      });
+      const titleEl = document.querySelector('title[data-i18n="meta_title"]');
+      if (titleEl) titleEl.textContent = d.meta_title;
+      localStorage.setItem('site_lang', lang);
+      document.body.style.textAlign = d.dir === 'rtl' ? '' : 'left';
+    }
+
+    // Init language
+    const saved = localStorage.getItem('site_lang') || 'ar';
+    applyLang(saved);
+
+    // Switcher
+    document.querySelectorAll('.lang-btn').forEach(btn=>{
+      btn.addEventListener('click', ()=> applyLang(btn.dataset.lang));
+    });
+
+    // ----- Form handlers -> Formspree -----
+    // Hero
+    const heroForm = document.getElementById('heroForm');
+    if (heroForm) heroForm.addEventListener('submit', async e=>{
+      e.preventDefault();
+      const a = document.getElementById('heroAlert');
+      const lang = localStorage.getItem('site_lang') || 'ar';
+      const dta = serialize(heroForm);
+      if(!validate(dta)){ showAlert(a,false,dict[lang].v_error); return; }
+      try{
+        const r = await fetch(heroForm.action, {
+          method:'POST',
+          body: new FormData(heroForm),
+          headers: {'Accept':'application/json'}
+        });
+        if(r.ok){
+          heroForm.reset();
+          showAlert(a,true,dict[lang].email_ok);
+        }else{
+          showAlert(a,false,dict[lang].email_err);
+        }
+      }catch(err){
+        showAlert(a,false,dict[lang].email_net);
+      }
+    });
+
+    // Contact
+    const contactForm = document.getElementById('contactForm');
+    if (contactForm) contactForm.addEventListener('submit', async e=>{
+      e.preventDefault();
+      const a = document.getElementById('formAlert');
+      const lang = localStorage.getItem('site_lang') || 'ar';
+      const dta = serialize(contactForm);
+      if(!validate(dta)){ showAlert(a,false,dict[lang].v_error); return; }
+      try{
+        const r = await fetch(contactForm.action, {
+          method:'POST',
+          body: new FormData(contactForm),
+          headers: {'Accept':'application/json'}
+        });
+        if(r.ok){
+          contactForm.reset();
+          showAlert(a,true,dict[lang].email_ok);
+        }else{
+          showAlert(a,false,dict[lang].email_err);
+        }
+      }catch(err){
+        showAlert(a,false,dict[lang].email_net);
+      }
+    });
+
+    // Newsletter (email only)
+    const subscribeForm = document.getElementById('subscribeForm');
+    if (subscribeForm) subscribeForm.addEventListener('submit', async e=>{
+      e.preventDefault();
+      const a = document.getElementById('subAlert');
+      const lang = localStorage.getItem('site_lang') || 'ar';
+      const email = (document.getElementById('sEmail').value||'').trim();
+      if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){ showAlert(a,false,dict[lang].subscribe_err); return; }
+      try{
+        const r = await fetch(subscribeForm.action, {
+          method:'POST',
+          body: new FormData(subscribeForm),
+          headers: {'Accept':'application/json'}
+        });
+        if(r.ok){
+          subscribeForm.reset();
+          showAlert(a,true,dict[lang].subscribe_ok);
+        }else{
+          showAlert(a,false,dict[lang].email_err);
+        }
+      }catch(err){
+        showAlert(a,false,dict[lang].email_net);
+      }
+    });
+  </script>
+</body>
+</html>
